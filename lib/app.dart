@@ -17,12 +17,12 @@ import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:csv/csv.dart';
-import 'package:cut_optimiser/domain/cut_optimiser_models.dart';
-import 'package:cut_optimiser/domain/cutting_engine.dart';
-import 'package:cut_optimiser/ui/cut_optimiser_widgets.dart';
+import 'package:cutoptimiser/domain/cutoptimiser_models.dart';
+import 'package:cutoptimiser/domain/cutting_engine.dart';
+import 'package:cutoptimiser/ui/cut_optimiser_widgets.dart';
 import 'package:file_selector/file_selector.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:pdf/pdf.dart' as pdf;
 import 'package:pdf/widgets.dart' as pw;
@@ -1373,7 +1373,7 @@ class _AppShellState extends State<AppShell> {
                   'Heuristic solution — optimality not proven. Verify all dimensions and machine constraints before cutting.'),
             ),
             pw.SizedBox(height: 12),
-            pw.Table.fromTextArray(
+            pw.TableHelper.fromTextArray(
               headers: ['Metric', 'Value'],
               data: [
                 ['Stock units', '${r.stockCount}'],
@@ -1408,7 +1408,7 @@ class _AppShellState extends State<AppShell> {
               pw.Text('${assembly.name} — ${assembly.quantity} to produce',
                   style: pw.TextStyle(
                       fontSize: 13, fontWeight: pw.FontWeight.bold)),
-              pw.Table.fromTextArray(
+              pw.TableHelper.fromTextArray(
                 headers: [
                   'Part',
                   'Per assembly',
@@ -1463,7 +1463,7 @@ class _AppShellState extends State<AppShell> {
                   style: pw.TextStyle(
                       fontSize: 13, fontWeight: pw.FontWeight.bold)),
               if (r.mode == CutMode.linear)
-                pw.Table.fromTextArray(
+                pw.TableHelper.fromTextArray(
                   headers: ['Bar', 'Part', 'Start', 'Length'],
                   data: [
                     for (final (stockName, index, part) in placements)
@@ -1476,7 +1476,7 @@ class _AppShellState extends State<AppShell> {
                   ],
                 )
               else
-                pw.Table.fromTextArray(
+                pw.TableHelper.fromTextArray(
                   headers: ['Sheet', 'Part', 'X', 'Y', 'W', 'H', 'Rotated'],
                   data: [
                     for (final (stockName, index, part) in placements)

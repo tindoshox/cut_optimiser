@@ -1,8 +1,8 @@
 export 'app.dart';
-export 'domain/cut_optimiser_models.dart';
+export 'domain/cutoptimiser_models.dart';
 export 'domain/cutting_engine.dart';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'app.dart';
 

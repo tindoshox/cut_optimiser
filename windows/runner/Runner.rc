@@ -89,11 +89,13 @@ BEGIN
     BEGIN
         BLOCK "040904e4"
         BEGIN
-            VALUE "FileDescription", "Cut Optimiser" "\0"
+            VALUE "CompanyName", "zw.co.mukanya" "\0"
+            VALUE "FileDescription", "cutoptimiser" "\0"
             VALUE "FileVersion", VERSION_AS_STRING "\0"
-            VALUE "InternalName", "cut_optimiser" "\0"
-            VALUE "OriginalFilename", "cut_optimiser.exe" "\0"
-            VALUE "ProductName", "Cut Optimiser" "\0"
+            VALUE "InternalName", "cutoptimiser" "\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 zw.co.mukanya. All rights reserved." "\0"
+            VALUE "OriginalFilename", "cutoptimiser.exe" "\0"
+            VALUE "ProductName", "cutoptimiser" "\0"
             VALUE "ProductVersion", VERSION_AS_STRING "\0"
         END
     END

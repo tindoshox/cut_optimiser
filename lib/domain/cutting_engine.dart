@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'dart:math' as math;
 import 'dart:ui';
 
-import 'cut_optimiser_models.dart';
+import 'cutoptimiser_models.dart';
 
 class LinearStick {
   LinearStick(this.index, this.cuts, this.used, this.stockLength,

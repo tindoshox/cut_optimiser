@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../domain/cut_optimiser_models.dart';
+import '../domain/cutoptimiser_models.dart';
 
 abstract class ProjectRepository {
   Future<List<Project>> loadProjects();
@@ -15,8 +15,8 @@ class SharedPreferencesProjectRepository implements ProjectRepository {
   SharedPreferencesProjectRepository(this._prefs);
 
   final SharedPreferences _prefs;
-  static const _storageKey = 'cut_optimiser_projects_v1';
-  static const _stocksStorageKey = 'cut_optimiser_stocks_v1';
+  static const _storageKey = 'cutoptimiser_projects_v1';
+  static const _stocksStorageKey = 'cutoptimiser_stocks_v1';
 
   @override
   Future<List<Project>> loadProjects() async {
